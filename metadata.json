@@ -1,0 +1,6 @@
+{
+  "name": "CampusConnect",
+  "description": "Smarter Student Management. Simplified. A modern student registration, directory, analytics, and multi-theme administration workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
